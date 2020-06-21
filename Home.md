@@ -9,7 +9,7 @@
 ### Clone git repository:
 `git clone https://github.com/zoltar007/target_osx`
 
-### Copy your big-endian Super Mario 64 USA ROM into the build directory:
+### Copy your big-endian Super Mario 64 USA ROM into the cloned repository directory:
 `cp baserom.us.z64 target_osx/`
 
 ### Switch to the cloned repository directory:
