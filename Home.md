@@ -15,7 +15,7 @@
 ### Switch to the cloned repository directory:
 `cd target_osx`
 
-### Build the PC port binary:
+### Compile the PC port binary:
 `make` or `make -j`
 You can also use `make TARGET_OSX=1` if you want to be specific.
 
