@@ -4,7 +4,11 @@
 `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`
 
 ### Install required packages:
+For macOS Mojave (10.14) & below:
 `brew install make gcc mingw-w64 pkg-config sdl2 glew libusb python3 git`
+
+For macOS Catalina (10.15) & above:
+`brew install make gcc mingw-w64 pkg-config sdl2 glew libusb git`
 
 ### Clone git repository:
 `git clone https://github.com/zoltar007/target_osx`
