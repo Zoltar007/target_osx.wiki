@@ -20,7 +20,7 @@ For macOS Catalina (10.15) & above:
 `cd target_osx`
 
 ### Compile the PC port binary:
-`make` or `make -j`
+`gmake` or `gmake -j`
 You can also use `make TARGET_OSX=1` if you want to be specific.
 
 ### Switch to the build directory:
