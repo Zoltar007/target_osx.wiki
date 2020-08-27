@@ -21,7 +21,7 @@ For macOS Catalina (10.15) & above:
 
 ### Compile the PC port binary:
 `gmake` or `gmake -j`
-You can also use `make TARGET_OSX=1` if you want to be specific.
+You can also use `gmake TARGET_OSX=1` if you want to be specific.
 
 ### Switch to the build directory:
 `cd build/us_pc`
